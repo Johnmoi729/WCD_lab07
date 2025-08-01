@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thêm Sản Phẩm</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h1>Thêm sản phẩm</h1>
+<form action="product" method="post">
+    <label for="name">Tên sản phẩm:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="price">Giá:</label>
+    <input type="number" id="price" name="price" step="0.01" min="0" required>
+
+    <input type="submit" value="Thêm">
+</form>
+<a href="product">Xem danh sách sản phẩm</a>
+</body>
+</html>
